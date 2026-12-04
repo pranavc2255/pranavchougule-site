@@ -9,7 +9,7 @@ export default function HomePage() {
       <section id="home" className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 md:pt-20 pb-14 md:pb-24">
         <div className="flex flex-row items-start gap-5 sm:gap-8 md:gap-16">
           <div className="flex-1 min-w-0">
-            <span className="tag tag-saffron mb-4 md:mb-6 inline-block text-[9px] sm:text-[11px]" style={{ whiteSpace: 'normal', lineHeight: 1.6 }}>Ph.D. Researcher | Drexel University</span>
+            <span className="tag tag-saffron mb-4 md:mb-6 inline-block text-[9px] sm:text-[11px]" style={{ whiteSpace: 'normal', lineHeight: 1.6 }}>Ph.D. Candidate | Drexel University</span>
             <h1 className="font-serif font-light text-ink leading-tight mb-4" style={{ fontSize: 'clamp(1.6rem, 7vw, 3.75rem)' }}>
               Pranav<br /><span className="font-semibold text-navy">Chougule</span>
             </h1>
@@ -78,7 +78,7 @@ export default function HomePage() {
           <dl className="space-y-6">
             <div className="border-l-2 border-saffron pl-5">
               <dt className="font-mono text-[10px] text-stone uppercase tracking-widest mb-2">Degree</dt>
-              <dd className="font-serif text-base text-navy">Ph.D. Researcher — Drexel University</dd>
+              <dd className="font-serif text-base text-navy">Ph.D. Candidate — Drexel University</dd>
             </div>
             <div className="border-l-2 border-saffron pl-5">
               <dt className="font-mono text-[10px] text-stone uppercase tracking-widest mb-2">Research Area</dt>

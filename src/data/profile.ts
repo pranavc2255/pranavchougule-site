@@ -7,7 +7,7 @@ export const focusAreas = [
   { label: 'Autonomous Robotic Inspection', sub: 'Nondestructive Evaluation · Ultrasonic Testing · Multimodal Sensing' },
 ]
 
-export const introduction = 'I am a Ph.D. researcher at Drexel University working on intelligent robotic systems, robot learning, and AI-driven perception. My research focuses on robotic manipulation, multimodal sensing, and autonomous inspection using vision-language models, imitation learning, reinforcement learning, and sim-to-real transfer.'
+export const introduction = 'I am a Ph.D. candidate at Drexel University working on intelligent robotic systems, robot learning, and AI-driven perception. My research focuses on robotic manipulation, multimodal sensing, and autonomous inspection using vision-language models, imitation learning, reinforcement learning, and sim-to-real transfer.'
 export const interaction = 'I develop and investigate robotic systems that use visual and sensor feedback to improve physical interaction, decision-making, and measurement reliability.'
 
 export const projects = [
@@ -15,7 +15,7 @@ export const projects = [
     title: 'Force-Guided Robotic Ultrasonic Inspection Using Imitation and Reinforcement Learning',
     status: 'Ongoing Research',
     topics: 'Robot Learning · Reinforcement Learning · Imitation Learning · Sim-to-Real',
-    description: 'Developing learning-based approaches for robotic ultrasonic inspection using force-sensor feedback. Investigating force-guided contact-control policies and sim-to-real transfer using MuJoCo, NVIDIA Isaac Sim, and Isaac Lab.',
+    description: 'Developing learning-based approaches for robotic ultrasonic inspection using force-sensor feedback. Designing force-guided contact-control policies and sim-to-real transfer using MuJoCo, NVIDIA Isaac Sim, and Isaac Lab.',
     results: null,
     technologies: ['Python', 'PyTorch', 'MuJoCo', 'Isaac Sim', 'Isaac Lab', 'ROS 2', 'Force Sensing'],
   },
@@ -63,7 +63,7 @@ export const publications = [
 ]
 
 export const about = [
-  'I am a Ph.D. researcher at Drexel University specializing in Robotics, Physical AI, Computer Vision, and Robot Learning.',
+  'I am a Ph.D. candidate at Drexel University specializing in Robotics, Physical AI, Computer Vision, and Robot Learning.',
   'My research investigates how robots can perceive their environments, interact with physical objects, and use sensor feedback to make intelligent decisions. I develop robotic inspection systems using vision-language models, multimodal perception, force sensing, and autonomous robotic manipulation.',
   'My ongoing research explores imitation learning, reinforcement learning, and sim-to-real transfer for force-guided robotic inspection using MuJoCo, NVIDIA Isaac Sim, and Isaac Lab.',
   'Previously, I earned an M.S. in Robotics and Autonomous Systems from Arizona State University and a B.Tech. in Mechanical Engineering from VJTI Mumbai.',

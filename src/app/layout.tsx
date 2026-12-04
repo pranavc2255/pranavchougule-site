@@ -11,7 +11,7 @@ export const viewport = {
 
 export const metadata: Metadata = {
   title: 'Pranav Chougule | Robot Learning, Physical AI & Robotics',
-  description: 'Ph.D. researcher at Drexel University working on robot learning, Physical AI, computer vision, and robotic manipulation, with nondestructive evaluation as a primary research application.',
+  description: 'Ph.D. candidate at Drexel University working on robot learning, Physical AI, computer vision, and robotic manipulation, with nondestructive evaluation as a primary research application.',
   keywords: ['robot learning', 'Physical AI', 'computer vision', 'robotics', 'reinforcement learning', 'imitation learning', 'robotic manipulation', 'NDE'],
 }
 

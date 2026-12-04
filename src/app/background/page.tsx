@@ -7,11 +7,11 @@ export const metadata: Metadata = {
 
 const education = [
   {
-    degree: 'Ph.D. Researcher — Drexel University',
+    degree: 'Ph.D. Candidate — Drexel University',
     institution: 'Drexel University',
     location: 'Philadelphia, Pennsylvania, USA',
     period: 'Current',
-    detail: 'Research Area: Robotics, Physical AI, Computer Vision & Robot Learning. Investigating sensor-guided robotic manipulation and autonomous inspection, with nondestructive evaluation as the primary research application.',
+    detail: 'Research Area: Robotics, Physical AI, Computer Vision & Robot Learning. Designing sensor-guided robotic manipulation and autonomous inspection, with nondestructive evaluation as the primary research application.',
     highlight: true
   },
   {
