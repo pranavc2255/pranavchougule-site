@@ -32,6 +32,16 @@ export const projects = [
 export const publications = [
   {
     category: 'Journal Articles',
+    title: 'A Vision-Language Artificial Intelligence System for Contact-Aware Robotic Ultrasonic Inspection of Reclaimed Construction Materials',
+    authors: 'Chougule, P., & Ebrahimkhanlou, A. (2026).',
+    venue: 'Expert Systems with Applications, 335, 134816',
+    status: 'Published',
+    doi: '10.1016/j.eswa.2026.134816',
+    firstAuthor: true,
+    underReview: false,
+  },
+  {
+    category: 'Journal Articles',
     title: 'A Robotic Ultrasonic Pulse Velocity System for Reclaimed Clay Bricks: A Statistical Comparison Between Manual and Robotic Measurements',
     authors: 'Nguyen, D. H. N., Chougule, P., Holgate, A., Cruz Rios, F., & Ebrahimkhanlou, A. (2026).',
     venue: 'Journal of Building Engineering',
@@ -49,16 +59,6 @@ export const publications = [
     doi: '10.1117/12.3093819',
     firstAuthor: true,
     underReview: false,
-  },
-  {
-    category: 'Manuscripts Under Review',
-    title: 'A Vision-Language Artificial Intelligence System for Contact-Aware Robotic Ultrasonic Inspection of Reclaimed Construction Materials',
-    authors: 'Chougule, P., et al. (2026).',
-    venue: 'Expert Systems with Applications',
-    status: 'Revised Manuscript Under Review',
-    doi: null,
-    firstAuthor: true,
-    underReview: true,
   },
 ]
 

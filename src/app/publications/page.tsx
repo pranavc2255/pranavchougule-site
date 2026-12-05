@@ -3,7 +3,7 @@ import { PublicationList } from '@/components/ResearchContent'
 
 export const metadata: Metadata = {
   title: 'Publications — Pranav Chougule',
-  description: 'Journal articles, conference proceedings, and manuscripts under review in robotic inspection, multimodal AI, and nondestructive evaluation.',
+  description: 'Journal articles and conference proceedings in robotic inspection, multimodal AI, and nondestructive evaluation.',
 }
 
 export default function PublicationsPage() {
@@ -11,10 +11,10 @@ export default function PublicationsPage() {
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20">
       <div className="mb-10 md:mb-16">
         <span className="tag mb-4 inline-block">Publications</span>
-        <h1 className="font-serif text-ink mb-4">Publications &amp; Manuscripts</h1>
+        <h1 className="font-serif text-ink mb-4">Publications</h1>
         <hr className="accent-rule w-20 mb-6" />
         <p className="font-sans text-sm md:text-base text-stone leading-relaxed max-w-2xl">
-          Published research in robotic inspection and intelligent sensing, followed by ongoing work under peer review.
+          Published research in robotic inspection, multimodal AI, and intelligent sensing.
         </p>
       </div>
       <PublicationList />
