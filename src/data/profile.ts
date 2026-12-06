@@ -18,6 +18,7 @@ export const projects = [
     description: 'Developing learning-based approaches for robotic ultrasonic inspection using force-sensor feedback. Designing force-guided contact-control policies and sim-to-real transfer using MuJoCo, NVIDIA Isaac Sim, and Isaac Lab.',
     results: null,
     technologies: ['Python', 'PyTorch', 'MuJoCo', 'Isaac Sim', 'Isaac Lab', 'ROS 2', 'Force Sensing'],
+    figure: { src: '/images/research/force-guided-upv-setup.jpg', width: 614, height: 580, alt: 'UR3e robot arm with a custom ultrasonic end-effector, stepper driver, Arduino Mega, and sensor amplifiers', caption: 'UR3e with the custom force-controlled ultrasonic end-effector and its control electronics.' },
   },
   {
     title: 'Vision-Language AI-Guided Robotic Ultrasonic Inspection',
@@ -26,6 +27,7 @@ export const projects = [
     description: 'Developed a vision-language-guided robotic inspection framework using Grounding DINO, SAM 2, CLIP, and Qwen2.5-VL-32B for material identification and contact-aware inspection planning.',
     results: 'Achieved 90.3% material-identification accuracy, 90.5% proper-contact selection, and an F1 score of 0.867 in the evaluated tasks.',
     technologies: ['UR3e', 'ROS 2', 'Intel RealSense D435i', 'Qwen2.5-VL', 'Grounding DINO', 'SAM 2', 'CLIP', 'Python', 'PyTorch'],
+    figure: { src: '/images/research/vlm-robot-setup.jpg', width: 614, height: 646, alt: 'UR3e robot arm with a wrist-mounted RGB-D camera above a ChArUco calibration target', caption: 'UR3e with a wrist-mounted RGB-D camera and ChArUco calibration target. Adapted from Chougule & Ebrahimkhanlou (2026), Expert Systems with Applications.' },
   },
 ]
 
@@ -37,6 +39,7 @@ export const publications = [
     venue: 'Expert Systems with Applications, 335, 134816',
     status: 'Published',
     doi: '10.1016/j.eswa.2026.134816',
+    figure: { src: '/images/research/vlm-pipeline.png', width: 1224, height: 586, alt: 'Framework diagram: open-vocabulary material perception, VLM contact affordance reasoning, 3D path-length estimation, and autonomous robotic UPV execution', caption: 'Framework overview: material perception, VLM contact reasoning, path-length estimation, and robotic UPV execution.' },
     firstAuthor: true,
     underReview: false,
   },
@@ -47,6 +50,7 @@ export const publications = [
     venue: 'Journal of Building Engineering',
     status: 'Published',
     doi: '10.1016/j.jobe.2026.117547',
+    figure: { src: '/images/research/brick-robotic-upv.jpg', width: 1000, height: 750, alt: 'UR3e robot arm with a dual linear-actuator ultrasonic end-effector measuring a reclaimed clay brick, next to a Proceq Pundit 200 instrument', caption: 'Robotic UPV system measuring a reclaimed clay brick. Nguyen et al. (2026), Journal of Building Engineering, CC BY 4.0.' },
     firstAuthor: false,
     underReview: false,
   },
@@ -57,6 +61,7 @@ export const publications = [
     venue: 'Proceedings of SPIE, 13952, 139520L',
     status: 'Published',
     doi: '10.1117/12.3093819',
+    figure: { src: '/images/research/co2-injection-setup.jpg', width: 1000, height: 847, alt: 'UR3e robot arm with a gas-injection mechanism and a Keyence laser profiler above fresh concrete slurry', caption: 'UR3e gas-injection mechanism and Keyence laser profiler over fresh 3D-printed concrete.' },
     firstAuthor: true,
     underReview: false,
   },

@@ -1,4 +1,18 @@
+import Image from 'next/image'
 import { focusAreas, projects, publications, profileLinks } from '@/data/profile'
+
+type Figure = { src: string; width: number; height: number; alt: string; caption: string }
+
+function ResearchFigure({ figure, bleed }: { figure: Figure; bleed: string }) {
+  return (
+    <figure className={`mb-5 border-b border-gray-100 bg-white ${bleed}`}>
+      <div className="relative w-full aspect-[16/10]">
+        <Image src={figure.src} alt={figure.alt} fill sizes="(max-width: 768px) 100vw, 560px" style={{ objectFit: 'contain' }} />
+      </div>
+      <figcaption className="font-sans text-xs text-stone leading-relaxed px-5 md:px-6 py-3">{figure.caption}</figcaption>
+    </figure>
+  )
+}
 
 export function FocusAreas() {
   return (
@@ -19,6 +33,7 @@ export function FeaturedProjects() {
     <div className="grid md:grid-cols-2 gap-5 md:gap-8">
       {projects.map(project => (
         <article key={project.title} className={`research-card border p-5 md:p-8 ${project.status ? 'border-saffron/40 bg-[#fffdf7]' : 'border-gray-100 bg-white'}`}>
+          {project.figure && <ResearchFigure figure={project.figure} bleed="-mx-5 -mt-5 md:-mx-8 md:-mt-8" />}
           {project.status && <span className="tag tag-saffron inline-block mb-4">{project.status}</span>}
           <h3 className="font-serif text-xl md:text-2xl text-navy leading-snug mb-3">{project.title}</h3>
           <p className="font-mono text-xs text-saffron-dark leading-relaxed mb-4">{project.topics}</p>
@@ -41,6 +56,7 @@ export function PublicationList() {
         <div key={paper.title}>
           <h3 className="font-mono text-xs text-stone uppercase tracking-widest mb-3">{paper.category}</h3>
           <article className={`research-card border p-5 md:p-7 ${paper.underReview ? 'border-saffron/40 bg-[#fffdf7]' : 'border-gray-100 bg-white'}`}>
+            {paper.figure && <ResearchFigure figure={paper.figure} bleed="-mx-5 -mt-5 md:-mx-7 md:-mt-7" />}
             <div className="flex flex-wrap gap-2 mb-4">
               <span className={`tag ${paper.underReview ? 'tag-saffron' : 'text-green-800 bg-green-50'}`}>{paper.status}</span>
               {paper.firstAuthor && <span className="tag">First Author</span>}
