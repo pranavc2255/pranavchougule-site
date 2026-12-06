@@ -4,11 +4,11 @@ export const focusAreas = [
   { label: 'Computer Vision & 3D Perception', sub: 'Object Detection · Instance Segmentation · 3D Reconstruction · Gaussian Splatting' },
   { label: 'Vision-Language Models & AI', sub: 'Multimodal Reasoning · Scene Understanding · Contact-Aware Planning' },
   { label: 'Robotics Simulation', sub: 'NVIDIA Isaac Lab · Isaac Sim · MuJoCo · ROS 2' },
-  { label: 'Autonomous Robotic Inspection', sub: 'Nondestructive Evaluation · Ultrasonic Testing · Multimodal Sensing' },
+  { label: 'Autonomous Robotic Inspection', sub: 'Nondestructive Evaluation · Ultrasonic Testing · Infrastructure, Manufacturing & Aerospace Structures' },
 ]
 
 export const introduction = 'I am a Ph.D. candidate at Drexel University working on intelligent robotic systems, robot learning, and AI-driven perception. My research focuses on robotic manipulation, multimodal sensing, and autonomous inspection using vision-language models, imitation learning, reinforcement learning, and sim-to-real transfer.'
-export const interaction = 'I develop and investigate robotic systems that use visual and sensor feedback to improve physical interaction, decision-making, and measurement reliability.'
+export const interaction = 'I develop robotic systems that use visual and sensor feedback to improve physical interaction, decision-making, and measurement reliability, with applications in the inspection of civil infrastructure, manufactured components, and aerospace structures.'
 
 export const projects = [
   {
