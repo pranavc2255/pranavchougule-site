@@ -14,7 +14,7 @@ export default function HomePage() {
               Pranav<br /><span className="font-semibold text-navy">Chougule</span>
             </h1>
             <hr className="accent-rule w-12 md:w-20 mb-4 md:mb-6" />
-            <p className="font-serif italic text-stone mb-6 leading-relaxed" style={{ fontSize: 'clamp(0.85rem, 2.5vw, 1.25rem)' }}>
+            <p className="font-serif italic text-stone mb-6 leading-relaxed" style={{ fontSize: 'clamp(1.1rem, 3.2vw, 1.6rem)' }}>
               Robot Learning · Physical AI · Computer Vision · Robotics
             </p>
             <div className="hidden sm:block font-sans text-base md:text-base text-stone leading-relaxed mb-8 max-w-xl space-y-4">
