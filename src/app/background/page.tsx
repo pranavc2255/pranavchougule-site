@@ -48,7 +48,7 @@ export default function BackgroundPage() {
         <span className="tag mb-4 inline-block">Background</span>
         <h1 className="font-serif text-ink mb-4">Education & Skills</h1>
         <hr className="accent-rule w-20 mb-5 md:mb-6" />
-        <p className="font-sans text-sm md:text-base text-stone max-w-2xl leading-relaxed">
+        <p className="font-sans text-base md:text-base text-stone max-w-2xl leading-relaxed">
           A trajectory from mechanical foundations in Mumbai to autonomous robotic systems
           at Drexel University — each step building toward the convergence of
           physical sensing and machine intelligence.
@@ -70,11 +70,11 @@ export default function BackgroundPage() {
                 <div className={`research-card border p-5 md:p-7 ${e.highlight ? 'border-saffron/40 bg-[#fffdf7]' : 'border-gray-100 bg-white'}`}>
                   <div className="flex flex-wrap items-center gap-2 md:gap-3 mb-2">
                     <span className={`tag ${e.highlight ? 'tag-saffron' : ''}`}>{e.period}</span>
-                    <span className="font-mono text-[10px] md:text-xs text-stone">{e.location}</span>
+                    <span className="font-mono text-xs md:text-sm text-stone">{e.location}</span>
                   </div>
                   <h3 className="font-serif text-lg md:text-2xl text-navy mb-1">{e.degree}</h3>
-                  <p className="font-sans text-sm md:text-base text-saffron-dark font-medium mb-2 md:mb-3">{e.institution}</p>
-                  <p className="font-sans text-sm text-stone leading-relaxed">{e.detail}</p>
+                  <p className="font-sans text-base md:text-base text-saffron-dark font-medium mb-2 md:mb-3">{e.institution}</p>
+                  <p className="font-sans text-base text-stone leading-relaxed">{e.detail}</p>
                 </div>
               </div>
             ))}

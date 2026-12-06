@@ -13,7 +13,7 @@ export default function ResearchPage() {
         <span className="tag mb-4 inline-block">Research</span>
         <h1 className="font-serif text-ink mb-4">Robot Learning &amp; Physical AI</h1>
         <hr className="accent-rule w-20 mb-6" />
-        <p className="font-sans text-sm md:text-base text-stone max-w-2xl leading-relaxed">
+        <p className="font-sans text-base md:text-base text-stone max-w-2xl leading-relaxed">
           My research connects robotic perception, physical interaction, and learning from sensor feedback.
           Nondestructive evaluation (NDE) is my primary research application, including autonomous,
           contact-aware ultrasonic inspection of reclaimed construction materials.

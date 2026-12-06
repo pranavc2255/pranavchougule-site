@@ -49,7 +49,7 @@ export default function Nav() {
           <span className="font-serif text-lg sm:text-xl font-semibold text-navy tracking-tight group-hover:text-navy-light transition-colors truncate">
             Pranav Chougule
           </span>
-          <span className="font-mono text-[9px] sm:text-[10px] text-stone tracking-widest uppercase mt-0.5 hidden sm:block">
+          <span className="font-mono text-xs sm:text-xs text-stone tracking-widest uppercase mt-0.5 hidden sm:block">
             Robot Learning · Physical AI · Robotics
           </span>
         </Link>
@@ -60,7 +60,7 @@ export default function Nav() {
             <Link
               key={l.href}
               href={l.href}
-              className={`nav-link font-sans text-sm font-medium tracking-wide pb-0.5 transition-colors whitespace-nowrap ${
+              className={`nav-link font-sans text-base font-medium tracking-wide pb-0.5 transition-colors whitespace-nowrap ${
                 pathname === l.href ? 'text-navy active' : 'text-stone hover:text-navy'
               }`}
             >
@@ -117,7 +117,7 @@ export default function Nav() {
                 className={`
                   flex items-center justify-between
                   px-3 py-3.5
-                  font-sans text-[15px] font-medium
+                  font-sans text-[17px] font-medium
                   border-b border-gray-50 last:border-0
                   transition-colors rounded-sm
                   ${pathname === l.href
@@ -138,7 +138,7 @@ export default function Nav() {
             <div className="pt-4 pb-2 px-3">
               <a
                 href="mailto:pranavc2204@gmail.com"
-                className="block text-center font-sans text-sm font-medium text-white bg-navy py-3 px-4 hover:bg-navy-light transition-colors"
+                className="block text-center font-sans text-base font-medium text-white bg-navy py-3 px-4 hover:bg-navy-light transition-colors"
               >
                 pranavc2204@gmail.com
               </a>
