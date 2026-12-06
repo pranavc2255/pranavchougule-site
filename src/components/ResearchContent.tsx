@@ -3,10 +3,10 @@ import { focusAreas, projects, publications, profileLinks } from '@/data/profile
 
 type Figure = { src: string; width: number; height: number; alt: string; caption: string }
 
-function ResearchFigure({ figure, bleed }: { figure: Figure; bleed: string }) {
+function ResearchFigure({ figure, bleed, box = 'aspect-[16/10]' }: { figure: Figure; bleed: string; box?: string }) {
   return (
     <figure className={`mb-5 border-b border-gray-100 bg-white ${bleed}`}>
-      <div className="relative w-full aspect-[16/10]">
+      <div className={`relative w-full ${box}`}>
         <Image src={figure.src} alt={figure.alt} fill sizes="(max-width: 768px) 100vw, 560px" style={{ objectFit: 'contain' }} />
       </div>
       <figcaption className="font-sans text-xs text-stone leading-relaxed px-5 md:px-6 py-3">{figure.caption}</figcaption>
@@ -56,7 +56,7 @@ export function PublicationList() {
         <div key={paper.title}>
           <h3 className="font-mono text-xs text-stone uppercase tracking-widest mb-3">{paper.category}</h3>
           <article className={`research-card border p-5 md:p-7 ${paper.underReview ? 'border-saffron/40 bg-[#fffdf7]' : 'border-gray-100 bg-white'}`}>
-            {paper.figure && <ResearchFigure figure={paper.figure} bleed="-mx-5 -mt-5 md:-mx-7 md:-mt-7" />}
+            {paper.figure && <ResearchFigure figure={paper.figure} bleed="-mx-5 -mt-5 md:-mx-7 md:-mt-7" box="h-56 md:h-72" />}
             <div className="flex flex-wrap gap-2 mb-4">
               <span className={`tag ${paper.underReview ? 'tag-saffron' : 'text-green-800 bg-green-50'}`}>{paper.status}</span>
               {paper.firstAuthor && <span className="tag">First Author</span>}
