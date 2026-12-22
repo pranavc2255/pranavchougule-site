@@ -7,9 +7,6 @@ export const focusAreas = [
   { label: 'Autonomous Robotic Inspection', sub: 'Nondestructive Evaluation · Ultrasonic Testing · Infrastructure, Manufacturing & Aerospace Structures' },
 ]
 
-export const introduction = 'I am a Ph.D. candidate at Drexel University working on intelligent robotic systems, robot learning, and AI-driven perception. My research focuses on robotic manipulation, multimodal sensing, and autonomous inspection using vision-language models, imitation learning, reinforcement learning, and sim-to-real transfer.'
-export const interaction = 'I develop robotic systems that use visual and sensor feedback to improve physical interaction, decision-making, and measurement reliability, with applications in the inspection of civil infrastructure, manufactured components, and aerospace structures.'
-
 export const projects = [
   {
     title: 'Force-Guided Robotic Ultrasonic Inspection Using Imitation and Reinforcement Learning',
@@ -67,15 +64,3 @@ export const publications = [
   },
 ]
 
-export const about = [
-  'I am a Ph.D. candidate at Drexel University specializing in Robotics, Physical AI, Computer Vision, and Robot Learning.',
-  'My research investigates how robots can perceive their environments, interact with physical objects, and use sensor feedback to make intelligent decisions. I develop robotic inspection systems using vision-language models, multimodal perception, force sensing, and autonomous robotic manipulation.',
-  'My ongoing research explores imitation learning, reinforcement learning, and sim-to-real transfer for force-guided robotic inspection using MuJoCo, NVIDIA Isaac Sim, and Isaac Lab.',
-  'Previously, I earned an M.S. in Robotics and Autonomous Systems from Arizona State University and a B.Tech. in Mechanical Engineering from VJTI Mumbai.',
-]
-export const interests = 'Robot Learning, Embodied AI, Physical AI, Reinforcement Learning, Imitation Learning, Robotic Manipulation, Computer Vision, Multimodal Perception, and Autonomous Robotics.'
-export const profileLinks = [
-  { label: 'Email', href: 'mailto:pranavc2204@gmail.com', value: 'pranavc2204@gmail.com' },
-  { label: 'GitHub', href: 'https://github.com/pranavc2255/', value: '/pranavc2255' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/pranavc2255/', value: '/in/pranavc2255' },
-]
